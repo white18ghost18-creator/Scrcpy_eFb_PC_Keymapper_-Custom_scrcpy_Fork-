@@ -1,4 +1,4 @@
-## Install the required build dependencies:
+# Install the required build dependencies:
 
 ```bash
 pacman -S --needed \
@@ -10,7 +10,7 @@ pacman -S --needed \
   mingw-w64-ucrt-x86_64-ffmpeg \
   mingw-w64-ucrt-x86_64-libusb
 ```
-## Place scrcpy-server (v5.0.1) in the repository root and compile:
+# Place scrcpy-server (v5.0.1) in the repository root and compile:
 
 ```bash
 meson setup build --buildtype=release -Dcompile_server=false -Dprebuilt_server=scrcpy-server
@@ -23,20 +23,20 @@ cp scrcpy-server build/app/
 ldd build/app/scrcpy.exe | grep '/ucrt64/bin/' | awk '{print $3}' | xargs -I {} cp -u "{}" build/app/
 ````
 ## 🚀 Usage
-# 🔌 Wired (USB)
+### 🔌 Wired (USB)
 ```bash
 SCRCPY_SERVER_PATH="$PWD/scrcpy-server" ./build/app/scrcpy.exe --turn-screen-off --stay-awake
 ```
 ## 📶 Wireless (Wi-Fi TCP/IP)
-# Connect once via USB on the same Wi-Fi network, then unplug after the mirror window opens:
+### Connect once via USB on the same Wi-Fi network, then unplug after the mirror window opens:
 
 ```bash
 SCRCPY_SERVER_PATH="$PWD/scrcpy-server" ./build/app/scrcpy.exe --tcpip --turn-screen-off --stay-awake
 ```
 ## ⚡ One-Click Windows .bat Launcher
-# Save this as launch-efootball.bat for instant launching without typing terminal commands:
+### Save this as launch-efootball.bat for instant launching without typing terminal commands:
 
-# DOS
+## DOS
 ```bash
 @echo off
 adb devices
@@ -60,7 +60,7 @@ If your device uses a different screen resolution or custom in-game button layou
 ```bash
 ninja -C build
 ```
-# ✨ Upstream scrcpy Features
+## ✨ Upstream scrcpy Features
 All standard scrcpy capabilities remain intact:
 
 Low-latency screen mirroring (30~120fps) with --turn-screen-off
@@ -72,3 +72,4 @@ Screen recording (--record=file.mp4)
 Bi-directional clipboard sync and physical HID / OTG / gamepad modes
 
 For full upstream documentation, see the official Genymobile/scrcpy repository.
+- [eFootball Keymap & Coordinate Calibration](KEYMAP_AND_COORDS.md)
