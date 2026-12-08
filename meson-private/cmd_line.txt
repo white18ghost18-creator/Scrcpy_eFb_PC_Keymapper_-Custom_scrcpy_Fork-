@@ -1,0 +1,7 @@
+[options]
+buildtype = release
+compile_server = false
+prebuilt_server = C:/Users/ayush/Downloads/scrcpy-efootball/scrcpy-server
+
+[properties]
+

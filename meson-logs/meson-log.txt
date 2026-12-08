@@ -1,0 +1,784 @@
+Build started at 2026-12-04T03:14:48.682870
+Main binary: C:/msys64/ucrt64/bin/python.exe
+Build Options: -Dbuildtype=release -Dcompile_server=false -Dprebuilt_server=C:/Users/ayush/Downloads/scrcpy-efootball/scrcpy-server
+Python system: Windows
+The Meson build system
+Version: 1.12.1
+Source dir: C:/Users/ayush/Downloads/scrcpy-efootball
+Build dir: C:/Users/ayush/Downloads/scrcpy-efootball/build
+Build type: native build
+Project name: scrcpy
+Project version: 5.0.1
+-----------
+Detecting compiler via: `icl ""` -> [WinError 2] The system cannot find the file specified
+-----------
+Detecting compiler via: `cl /?` -> [WinError 2] The system cannot find the file specified
+-----------
+Detecting compiler via: `cc --version` -> 0
+stdout:
+cc (Rev7, Built by MSYS2 project) 16.2.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+-----------
+Running command: -cpp -x c -E -dM -
+-----
+-----------
+Detecting linker via: `cc -Wl,--version` -> 0
+stdout:
+GNU ld (GNU Binutils) 2.47.20260726
+Copyright (C) 2026 Free Software Foundation, Inc.
+This program is free software; you may redistribute it under the terms of
+the GNU General Public License version 3 or (at your option) a later version.
+This program has absolutely no warranty.
+-----------
+stderr:
+collect2 version 16.2.0
+C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/liblto_plugin.dll -plugin-opt=C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\msys64\tmp\ccFLxhL9.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_eh -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_eh -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/msys64/ucrt64/bin/../../ucrt64 -m i386pep -Bdynamic C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/msys64/ucrt64/bin/../lib/gcc -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/msys64/ucrt64/bin/../../ucrt64/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -LC:/msys64/ucrt64/bin/../../ucrt64/lib --version -lmingw32 -lgcc -lgcc_eh -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lgcc_eh -lmingwex -lmsvcrt -lkernel32 C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/default-manifest.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o
+-----------
+Sanity check compiler command line: cc -o sanity_check_for_c.exe sanity_check_for_c.c -D_FILE_OFFSET_BITS=64
+Sanity check compile stdout:
+
+-----
+Sanity check compile stderr:
+
+-----
+Sanity check built target output for host machine c compiler
+ -- Running test binary command:  C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/sanity_check_for_c.exe
+-----------
+Sanity check: `C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/sanity_check_for_c.exe` -> 0
+ -- stdout:
+ 
+ -- stderr:
+ 
+ -- returncode: 0
+C compiler for the host machine: cc (gcc 16.2.0 "cc (Rev7, Built by MSYS2 project) 16.2.0")
+C linker for the host machine: cc ld.bfd 2.47.20260726
+-----------
+Detecting archiver via: `gcc-ar --version` -> 0
+stdout:
+GNU ar (GNU Binutils) 2.47.20260726
+Copyright (C) 2026 Free Software Foundation, Inc.
+This program is free software; you may redistribute it under the terms of
+the GNU General Public License version 3 or (at your option) any later version.
+This program has absolutely no warranty.
+-----------
+-----------
+Detecting compiler via: `icl ""` -> [WinError 2] The system cannot find the file specified
+-----------
+Detecting compiler via: `cl /?` -> [WinError 2] The system cannot find the file specified
+-----------
+Detecting compiler via: `cc --version` -> 0
+stdout:
+cc (Rev7, Built by MSYS2 project) 16.2.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+-----------
+Running command: -cpp -x c -E -dM -
+-----
+-----------
+Detecting linker via: `cc -Wl,--version` -> 0
+stdout:
+GNU ld (GNU Binutils) 2.47.20260726
+Copyright (C) 2026 Free Software Foundation, Inc.
+This program is free software; you may redistribute it under the terms of
+the GNU General Public License version 3 or (at your option) a later version.
+This program has absolutely no warranty.
+-----------
+stderr:
+collect2 version 16.2.0
+C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/liblto_plugin.dll -plugin-opt=C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\msys64\tmp\ccYjJdWc.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_eh -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_eh -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/msys64/ucrt64/bin/../../ucrt64 -m i386pep -Bdynamic C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/msys64/ucrt64/bin/../lib/gcc -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/msys64/ucrt64/bin/../../ucrt64/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -LC:/msys64/ucrt64/bin/../../ucrt64/lib --version -lmingw32 -lgcc -lgcc_eh -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lgcc_eh -lmingwex -lmsvcrt -lkernel32 C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/default-manifest.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o
+-----------
+Sanity check compiler command line: cc -o sanity_check_for_c.exe sanity_check_for_c.c -D_FILE_OFFSET_BITS=64
+Sanity check compile stdout:
+
+-----
+Sanity check compile stderr:
+
+-----
+Sanity check built target output for build machine c compiler
+ -- Running test binary command:  C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/sanity_check_for_c.exe
+-----------
+Sanity check: `C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/sanity_check_for_c.exe` -> 0
+ -- stdout:
+ 
+ -- stderr:
+ 
+ -- returncode: 0
+C compiler for the build machine: cc (gcc 16.2.0 "cc (Rev7, Built by MSYS2 project) 16.2.0")
+C linker for the build machine: cc ld.bfd 2.47.20260726
+Build machine cpu family: x86_64
+Build machine cpu: x86_64
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Target machine cpu family: x86_64
+Target machine cpu: x86_64
+Windows resource compiler: GNU windres (GNU Binutils) 2.47.20260726
+Pkg-config binary missing from cross or native file, or env var undefined.
+Trying a default Pkg-config fallback at pkg-config
+Found pkg-config: YES (C:\msys64\ucrt64\bin/pkg-config.exe) 3.0.11
+Determining dependency 'libavformat' with pkg-config executable 'C:\\msys64\\ucrt64\\bin/pkg-config.exe'
+env[PKG_CONFIG_PATH]: C:\msys64\ucrt64\lib\pkgconfig;C:\msys64\ucrt64\share\pkgconfig
+env[PKG_CONFIG_SYSTEM_INCLUDE_PATH]: C:/msys64/ucrt64/include
+env[PKG_CONFIG_SYSTEM_LIBRARY_PATH]: C:/msys64/ucrt64/lib
+env[PKG_CONFIG]: C:\msys64\ucrt64\bin/pkg-config.exe
+-----------
+Called: `C:\msys64\ucrt64\bin/pkg-config.exe --modversion libavformat` -> 0
+stdout:
+63.16.100
+-----------
+env[PKG_CONFIG_PATH]: C:\msys64\ucrt64\lib\pkgconfig;C:\msys64\ucrt64\share\pkgconfig
+env[PKG_CONFIG_SYSTEM_INCLUDE_PATH]: C:/msys64/ucrt64/include
+env[PKG_CONFIG_SYSTEM_LIBRARY_PATH]: C:/msys64/ucrt64/lib
+env[PKG_CONFIG]: C:\msys64\ucrt64\bin/pkg-config.exe
+-----------
+Called: `C:\msys64\ucrt64\bin/pkg-config.exe --cflags libavformat` -> 0
+env[PKG_CONFIG_PATH]: C:\msys64\ucrt64\lib\pkgconfig;C:\msys64\ucrt64\share\pkgconfig
+env[PKG_CONFIG_SYSTEM_INCLUDE_PATH]: C:/msys64/ucrt64/include
+env[PKG_CONFIG_SYSTEM_LIBRARY_PATH]: C:/msys64/ucrt64/lib
+env[PKG_CONFIG_ALLOW_SYSTEM_LIBS]: 1
+env[PKG_CONFIG]: C:\msys64\ucrt64\bin/pkg-config.exe
+-----------
+Called: `C:\msys64\ucrt64\bin/pkg-config.exe --libs libavformat` -> 0
+stdout:
+-LC:/msys64/ucrt64/lib -lavformat
+-----------
+env[PKG_CONFIG_PATH]: C:\msys64\ucrt64\lib\pkgconfig;C:\msys64\ucrt64\share\pkgconfig
+env[PKG_CONFIG_SYSTEM_INCLUDE_PATH]: C:/msys64/ucrt64/include
+env[PKG_CONFIG_SYSTEM_LIBRARY_PATH]: C:/msys64/ucrt64/lib
+env[PKG_CONFIG]: C:\msys64\ucrt64\bin/pkg-config.exe
+-----------
+Called: `C:\msys64\ucrt64\bin/pkg-config.exe --libs libavformat` -> 0
+stdout:
+-lavformat
+-----------
+Running compile:
+Working directory:  C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/tmpwk02gn8t
+Code:
+
+        #include<stddef.h>
+        #include<stdio.h>
+        int main(void) {
+            printf("%ld\n", (long)(sizeof(void *)));
+            return 0;
+        }
+-----------
+Command line: `cc C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/tmpwk02gn8t/testfile.c -o C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/tmpwk02gn8t/output.exe -D_FILE_OFFSET_BITS=64 -O0 -U_FORTIFY_SOURCE` -> 0
+Program stdout:
+
+8
+
+Program stderr:
+
+
+Running compile:
+Working directory:  C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/tmpjohxlagy
+Code:
+
+-----------
+Command line: `cc C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/tmpjohxlagy/testfile.c -o C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/tmpjohxlagy/output.obj -c -D_FILE_OFFSET_BITS=64 -O0 -U_FORTIFY_SOURCE --print-search-dirs` -> 0
+stdout:
+install: C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/
+programs: =C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/;C:/msys64/ucrt64/bin/../lib/gcc/;C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/x86_64-w64-mingw32/16.2.0/;C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/
+libraries: =C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/;C:/msys64/ucrt64/bin/../lib/gcc/;C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/x86_64-w64-mingw32/16.2.0/;C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib/;C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../x86_64-w64-mingw32/16.2.0/;C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/;C:/msys64/ucrt64/bin/../../ucrt64/lib/x86_64-w64-mingw32/16.2.0/;C:/msys64/ucrt64/bin/../../ucrt64/lib/../lib/;C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/;C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../;C:/msys64/ucrt64/bin/../../ucrt64/lib/
+-----------
+Run-time dependency libavformat found: YES 63.16.100
+Determining dependency 'libavcodec' with pkg-config executable 'C:\\msys64\\ucrt64\\bin/pkg-config.exe'
+env[PKG_CONFIG_PATH]: C:\msys64\ucrt64\lib\pkgconfig;C:\msys64\ucrt64\share\pkgconfig
+env[PKG_CONFIG_SYSTEM_INCLUDE_PATH]: C:/msys64/ucrt64/include
+env[PKG_CONFIG_SYSTEM_LIBRARY_PATH]: C:/msys64/ucrt64/lib
+env[PKG_CONFIG]: C:\msys64\ucrt64\bin/pkg-config.exe
+-----------
+Called: `C:\msys64\ucrt64\bin/pkg-config.exe --modversion libavcodec` -> 0
+stdout:
+63.24.100
+-----------
+env[PKG_CONFIG_PATH]: C:\msys64\ucrt64\lib\pkgconfig;C:\msys64\ucrt64\share\pkgconfig
+env[PKG_CONFIG_SYSTEM_INCLUDE_PATH]: C:/msys64/ucrt64/include
+env[PKG_CONFIG_SYSTEM_LIBRARY_PATH]: C:/msys64/ucrt64/lib
+env[PKG_CONFIG]: C:\msys64\ucrt64\bin/pkg-config.exe
+-----------
+Called: `C:\msys64\ucrt64\bin/pkg-config.exe --cflags libavcodec` -> 0
+env[PKG_CONFIG_PATH]: C:\msys64\ucrt64\lib\pkgconfig;C:\msys64\ucrt64\share\pkgconfig
+env[PKG_CONFIG_SYSTEM_INCLUDE_PATH]: C:/msys64/ucrt64/include
+env[PKG_CONFIG_SYSTEM_LIBRARY_PATH]: C:/msys64/ucrt64/lib
+env[PKG_CONFIG_ALLOW_SYSTEM_LIBS]: 1
+env[PKG_CONFIG]: C:\msys64\ucrt64\bin/pkg-config.exe
+-----------
+Called: `C:\msys64\ucrt64\bin/pkg-config.exe --libs libavcodec` -> 0
+stdout:
+-LC:/msys64/ucrt64/lib -lavcodec
+-----------
+env[PKG_CONFIG_PATH]: C:\msys64\ucrt64\lib\pkgconfig;C:\msys64\ucrt64\share\pkgconfig
+env[PKG_CONFIG_SYSTEM_INCLUDE_PATH]: C:/msys64/ucrt64/include
+env[PKG_CONFIG_SYSTEM_LIBRARY_PATH]: C:/msys64/ucrt64/lib
+env[PKG_CONFIG]: C:\msys64\ucrt64\bin/pkg-config.exe
+-----------
+Called: `C:\msys64\ucrt64\bin/pkg-config.exe --libs libavcodec` -> 0
+stdout:
+-lavcodec
+-----------
+Run-time dependency libavcodec found: YES 63.24.100
+Determining dependency 'libavutil' with pkg-config executable 'C:\\msys64\\ucrt64\\bin/pkg-config.exe'
+env[PKG_CONFIG_PATH]: C:\msys64\ucrt64\lib\pkgconfig;C:\msys64\ucrt64\share\pkgconfig
+env[PKG_CONFIG_SYSTEM_INCLUDE_PATH]: C:/msys64/ucrt64/include
+env[PKG_CONFIG_SYSTEM_LIBRARY_PATH]: C:/msys64/ucrt64/lib
+env[PKG_CONFIG]: C:\msys64\ucrt64\bin/pkg-config.exe
+-----------
+Called: `C:\msys64\ucrt64\bin/pkg-config.exe --modversion libavutil` -> 0
+stdout:
+61.19.100
+-----------
+env[PKG_CONFIG_PATH]: C:\msys64\ucrt64\lib\pkgconfig;C:\msys64\ucrt64\share\pkgconfig
+env[PKG_CONFIG_SYSTEM_INCLUDE_PATH]: C:/msys64/ucrt64/include
+env[PKG_CONFIG_SYSTEM_LIBRARY_PATH]: C:/msys64/ucrt64/lib
+env[PKG_CONFIG]: C:\msys64\ucrt64\bin/pkg-config.exe
+-----------
+Called: `C:\msys64\ucrt64\bin/pkg-config.exe --cflags libavutil` -> 0
+env[PKG_CONFIG_PATH]: C:\msys64\ucrt64\lib\pkgconfig;C:\msys64\ucrt64\share\pkgconfig
+env[PKG_CONFIG_SYSTEM_INCLUDE_PATH]: C:/msys64/ucrt64/include
+env[PKG_CONFIG_SYSTEM_LIBRARY_PATH]: C:/msys64/ucrt64/lib
+env[PKG_CONFIG_ALLOW_SYSTEM_LIBS]: 1
+env[PKG_CONFIG]: C:\msys64\ucrt64\bin/pkg-config.exe
+-----------
+Called: `C:\msys64\ucrt64\bin/pkg-config.exe --libs libavutil` -> 0
+stdout:
+-LC:/msys64/ucrt64/lib -lavutil
+-----------
+env[PKG_CONFIG_PATH]: C:\msys64\ucrt64\lib\pkgconfig;C:\msys64\ucrt64\share\pkgconfig
+env[PKG_CONFIG_SYSTEM_INCLUDE_PATH]: C:/msys64/ucrt64/include
+env[PKG_CONFIG_SYSTEM_LIBRARY_PATH]: C:/msys64/ucrt64/lib
+env[PKG_CONFIG]: C:\msys64\ucrt64\bin/pkg-config.exe
+-----------
+Called: `C:\msys64\ucrt64\bin/pkg-config.exe --libs libavutil` -> 0
+stdout:
+-lavutil
+-----------
+Run-time dependency libavutil found: YES 61.19.100
+Determining dependency 'libswresample' with pkg-config executable 'C:\\msys64\\ucrt64\\bin/pkg-config.exe'
+env[PKG_CONFIG_PATH]: C:\msys64\ucrt64\lib\pkgconfig;C:\msys64\ucrt64\share\pkgconfig
+env[PKG_CONFIG_SYSTEM_INCLUDE_PATH]: C:/msys64/ucrt64/include
+env[PKG_CONFIG_SYSTEM_LIBRARY_PATH]: C:/msys64/ucrt64/lib
+env[PKG_CONFIG]: C:\msys64\ucrt64\bin/pkg-config.exe
+-----------
+Called: `C:\msys64\ucrt64\bin/pkg-config.exe --modversion libswresample` -> 0
+stdout:
+7.6.100
+-----------
+env[PKG_CONFIG_PATH]: C:\msys64\ucrt64\lib\pkgconfig;C:\msys64\ucrt64\share\pkgconfig
+env[PKG_CONFIG_SYSTEM_INCLUDE_PATH]: C:/msys64/ucrt64/include
+env[PKG_CONFIG_SYSTEM_LIBRARY_PATH]: C:/msys64/ucrt64/lib
+env[PKG_CONFIG]: C:\msys64\ucrt64\bin/pkg-config.exe
+-----------
+Called: `C:\msys64\ucrt64\bin/pkg-config.exe --cflags libswresample` -> 0
+env[PKG_CONFIG_PATH]: C:\msys64\ucrt64\lib\pkgconfig;C:\msys64\ucrt64\share\pkgconfig
+env[PKG_CONFIG_SYSTEM_INCLUDE_PATH]: C:/msys64/ucrt64/include
+env[PKG_CONFIG_SYSTEM_LIBRARY_PATH]: C:/msys64/ucrt64/lib
+env[PKG_CONFIG_ALLOW_SYSTEM_LIBS]: 1
+env[PKG_CONFIG]: C:\msys64\ucrt64\bin/pkg-config.exe
+-----------
+Called: `C:\msys64\ucrt64\bin/pkg-config.exe --libs libswresample` -> 0
+stdout:
+-LC:/msys64/ucrt64/lib -lswresample
+-----------
+env[PKG_CONFIG_PATH]: C:\msys64\ucrt64\lib\pkgconfig;C:\msys64\ucrt64\share\pkgconfig
+env[PKG_CONFIG_SYSTEM_INCLUDE_PATH]: C:/msys64/ucrt64/include
+env[PKG_CONFIG_SYSTEM_LIBRARY_PATH]: C:/msys64/ucrt64/lib
+env[PKG_CONFIG]: C:\msys64\ucrt64\bin/pkg-config.exe
+-----------
+Called: `C:\msys64\ucrt64\bin/pkg-config.exe --libs libswresample` -> 0
+stdout:
+-lswresample
+-----------
+Run-time dependency libswresample found: YES 7.6.100
+Determining dependency 'sdl3' with pkg-config executable 'C:\\msys64\\ucrt64\\bin/pkg-config.exe'
+env[PKG_CONFIG_PATH]: C:\msys64\ucrt64\lib\pkgconfig;C:\msys64\ucrt64\share\pkgconfig
+env[PKG_CONFIG_SYSTEM_INCLUDE_PATH]: C:/msys64/ucrt64/include
+env[PKG_CONFIG_SYSTEM_LIBRARY_PATH]: C:/msys64/ucrt64/lib
+env[PKG_CONFIG]: C:\msys64\ucrt64\bin/pkg-config.exe
+-----------
+Called: `C:\msys64\ucrt64\bin/pkg-config.exe --modversion sdl3` -> 0
+stdout:
+3.4.22
+-----------
+env[PKG_CONFIG_PATH]: C:\msys64\ucrt64\lib\pkgconfig;C:\msys64\ucrt64\share\pkgconfig
+env[PKG_CONFIG_SYSTEM_INCLUDE_PATH]: C:/msys64/ucrt64/include
+env[PKG_CONFIG_SYSTEM_LIBRARY_PATH]: C:/msys64/ucrt64/lib
+env[PKG_CONFIG]: C:\msys64\ucrt64\bin/pkg-config.exe
+-----------
+Called: `C:\msys64\ucrt64\bin/pkg-config.exe --cflags sdl3` -> 0
+env[PKG_CONFIG_PATH]: C:\msys64\ucrt64\lib\pkgconfig;C:\msys64\ucrt64\share\pkgconfig
+env[PKG_CONFIG_SYSTEM_INCLUDE_PATH]: C:/msys64/ucrt64/include
+env[PKG_CONFIG_SYSTEM_LIBRARY_PATH]: C:/msys64/ucrt64/lib
+env[PKG_CONFIG_ALLOW_SYSTEM_LIBS]: 1
+env[PKG_CONFIG]: C:\msys64\ucrt64\bin/pkg-config.exe
+-----------
+Called: `C:\msys64\ucrt64\bin/pkg-config.exe --libs sdl3` -> 0
+stdout:
+-LC:/msys64/ucrt64/lib -lSDL3 -mwindows
+-----------
+env[PKG_CONFIG_PATH]: C:\msys64\ucrt64\lib\pkgconfig;C:\msys64\ucrt64\share\pkgconfig
+env[PKG_CONFIG_SYSTEM_INCLUDE_PATH]: C:/msys64/ucrt64/include
+env[PKG_CONFIG_SYSTEM_LIBRARY_PATH]: C:/msys64/ucrt64/lib
+env[PKG_CONFIG]: C:\msys64\ucrt64\bin/pkg-config.exe
+-----------
+Called: `C:\msys64\ucrt64\bin/pkg-config.exe --libs sdl3` -> 0
+stdout:
+-lSDL3 -mwindows
+-----------
+Run-time dependency sdl3 found: YES 3.4.22
+Determining dependency 'libusb-1.0' with pkg-config executable 'C:\\msys64\\ucrt64\\bin/pkg-config.exe'
+env[PKG_CONFIG_PATH]: C:\msys64\ucrt64\lib\pkgconfig;C:\msys64\ucrt64\share\pkgconfig
+env[PKG_CONFIG_SYSTEM_INCLUDE_PATH]: C:/msys64/ucrt64/include
+env[PKG_CONFIG_SYSTEM_LIBRARY_PATH]: C:/msys64/ucrt64/lib
+env[PKG_CONFIG]: C:\msys64\ucrt64\bin/pkg-config.exe
+-----------
+Called: `C:\msys64\ucrt64\bin/pkg-config.exe --modversion libusb-1.0` -> 0
+stdout:
+1.0.30
+-----------
+env[PKG_CONFIG_PATH]: C:\msys64\ucrt64\lib\pkgconfig;C:\msys64\ucrt64\share\pkgconfig
+env[PKG_CONFIG_SYSTEM_INCLUDE_PATH]: C:/msys64/ucrt64/include
+env[PKG_CONFIG_SYSTEM_LIBRARY_PATH]: C:/msys64/ucrt64/lib
+env[PKG_CONFIG]: C:\msys64\ucrt64\bin/pkg-config.exe
+-----------
+Called: `C:\msys64\ucrt64\bin/pkg-config.exe --cflags libusb-1.0` -> 0
+stdout:
+-IC:/msys64/ucrt64/include/libusb-1.0
+-----------
+env[PKG_CONFIG_PATH]: C:\msys64\ucrt64\lib\pkgconfig;C:\msys64\ucrt64\share\pkgconfig
+env[PKG_CONFIG_SYSTEM_INCLUDE_PATH]: C:/msys64/ucrt64/include
+env[PKG_CONFIG_SYSTEM_LIBRARY_PATH]: C:/msys64/ucrt64/lib
+env[PKG_CONFIG_ALLOW_SYSTEM_LIBS]: 1
+env[PKG_CONFIG]: C:\msys64\ucrt64\bin/pkg-config.exe
+-----------
+Called: `C:\msys64\ucrt64\bin/pkg-config.exe --libs libusb-1.0` -> 0
+stdout:
+-LC:/msys64/ucrt64/lib -lusb-1.0
+-----------
+env[PKG_CONFIG_PATH]: C:\msys64\ucrt64\lib\pkgconfig;C:\msys64\ucrt64\share\pkgconfig
+env[PKG_CONFIG_SYSTEM_INCLUDE_PATH]: C:/msys64/ucrt64/include
+env[PKG_CONFIG_SYSTEM_LIBRARY_PATH]: C:/msys64/ucrt64/lib
+env[PKG_CONFIG]: C:\msys64\ucrt64\bin/pkg-config.exe
+-----------
+Called: `C:\msys64\ucrt64\bin/pkg-config.exe --libs libusb-1.0` -> 0
+stdout:
+-lusb-1.0
+-----------
+Run-time dependency libusb-1.0 found: YES 1.0.30
+Running compile:
+Working directory:  C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/tmpbfoy5sa8
+Code:
+int main(void) { return 0; }
+
+-----------
+Command line: `cc C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/tmpbfoy5sa8/testfile.c -o C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/tmpbfoy5sa8/output.exe -D_FILE_OFFSET_BITS=64 -O0 -U_FORTIFY_SOURCE -lmingw32 -Wl,--allow-shlib-undefined` -> 0
+Library mingw32 found: YES
+Running compile:
+Working directory:  C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/tmpnbiber1b
+Code:
+int main(void) { return 0; }
+
+-----------
+Command line: `cc C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/tmpnbiber1b/testfile.c -o C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/tmpnbiber1b/output.exe -D_FILE_OFFSET_BITS=64 -O0 -U_FORTIFY_SOURCE -lws2_32 -Wl,--allow-shlib-undefined` -> 0
+Library ws2_32 found: YES
+Running compile:
+Working directory:  C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/tmp1tt_dkdw
+Code:
+
+        #define strdup meson_disable_define_of_strdup
+        
+        #include <limits.h>
+        #undef strdup
+        
+        #ifdef __cplusplus
+        extern "C"
+        #endif
+        char strdup (void);
+        
+        #if defined __stub_strdup || defined __stub___strdup
+        fail fail fail this function is not going to work
+        #endif
+        
+        int main(void) {
+          return strdup ();
+        }
+-----------
+Command line: `cc C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/tmp1tt_dkdw/testfile.c -o C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/tmp1tt_dkdw/output.exe -D_FILE_OFFSET_BITS=64 -O0 -U_FORTIFY_SOURCE -std=c11 -Wl,--start-group -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 -Wl,--end-group` -> 0
+Checking for function "strdup" : YES 
+Running compile:
+Working directory:  C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/tmpp7smp8v4
+Code:
+
+        #define asprintf meson_disable_define_of_asprintf
+        
+        #include <limits.h>
+        #undef asprintf
+        
+        #ifdef __cplusplus
+        extern "C"
+        #endif
+        char asprintf (void);
+        
+        #if defined __stub_asprintf || defined __stub___asprintf
+        fail fail fail this function is not going to work
+        #endif
+        
+        int main(void) {
+          return asprintf ();
+        }
+-----------
+Command line: `cc C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/tmpp7smp8v4/testfile.c -o C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/tmpp7smp8v4/output.exe -D_FILE_OFFSET_BITS=64 -O0 -U_FORTIFY_SOURCE -std=c11 -Wl,--start-group -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 -Wl,--end-group` -> 0
+Checking for function "asprintf" : YES 
+Running compile:
+Working directory:  C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/tmphi7ww9o6
+Code:
+
+        #define vasprintf meson_disable_define_of_vasprintf
+        
+        #include <limits.h>
+        #undef vasprintf
+        
+        #ifdef __cplusplus
+        extern "C"
+        #endif
+        char vasprintf (void);
+        
+        #if defined __stub_vasprintf || defined __stub___vasprintf
+        fail fail fail this function is not going to work
+        #endif
+        
+        int main(void) {
+          return vasprintf ();
+        }
+-----------
+Command line: `cc C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/tmphi7ww9o6/testfile.c -o C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/tmphi7ww9o6/output.exe -D_FILE_OFFSET_BITS=64 -O0 -U_FORTIFY_SOURCE -std=c11 -Wl,--start-group -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 -Wl,--end-group` -> 0
+Checking for function "vasprintf" : YES 
+Running compile:
+Working directory:  C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/tmpz2b0dgfo
+Code:
+
+        #define nrand48 meson_disable_define_of_nrand48
+        
+        #include <limits.h>
+        #undef nrand48
+        
+        #ifdef __cplusplus
+        extern "C"
+        #endif
+        char nrand48 (void);
+        
+        #if defined __stub_nrand48 || defined __stub___nrand48
+        fail fail fail this function is not going to work
+        #endif
+        
+        int main(void) {
+          return nrand48 ();
+        }
+-----------
+Command line: `cc C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/tmpz2b0dgfo/testfile.c -o C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/tmpz2b0dgfo/output.exe -D_FILE_OFFSET_BITS=64 -O0 -U_FORTIFY_SOURCE -std=c11 -Wl,--start-group -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 -Wl,--end-group` -> 1
+stderr:
+C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe: C:\msys64\tmp\ccSRC5UP.o:testfile.c:(.text+0xe): undefined reference to `nrand48'
+collect2.exe: error: ld returned 1 exit status
+-----------
+Running compile:
+Working directory:  C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/tmp_uu54rjv
+Code:
+
+        int main(void) {
+
+        /* With some toolchains (MSYS2/mingw for example) the compiler
+         * provides various builtins which are not really implemented and
+         * fall back to the stdlib where they aren't provided and fail at
+         * build/link time. In case the user provides a header, including
+         * the header didn't lead to the function being defined, and the
+         * function we are checking isn't a builtin itself we assume the
+         * builtin is not functional and we just error out. */
+        #if !1 && !defined(nrand48) && !0
+            #error "No definition for __builtin_nrand48 found in the prefix"
+        #endif
+
+        #ifdef __has_builtin
+            #if !__has_builtin(__builtin_nrand48)
+                #error "__builtin_nrand48 not found"
+            #endif
+        #elif ! defined(nrand48)
+            __builtin_nrand48;
+        #endif
+        return 0;
+        }
+-----------
+Command line: `cc C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/tmp_uu54rjv/testfile.c -o C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/tmp_uu54rjv/output.exe -D_FILE_OFFSET_BITS=64 -O0 -U_FORTIFY_SOURCE -std=c11 -Wl,--start-group -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 -Wl,--end-group` -> 1
+stderr:
+C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/tmp_uu54rjv/testfile.c: In function 'main':
+C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/tmp_uu54rjv/testfile.c:17:18: error: #error "__builtin_nrand48 not found"
+   17 |                 #error "__builtin_nrand48 not found"
+      |                  ^~~~~
+-----------
+Checking for function "nrand48" : NO 
+Running compile:
+Working directory:  C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/tmpzkeikq6a
+Code:
+
+        #define jrand48 meson_disable_define_of_jrand48
+        
+        #include <limits.h>
+        #undef jrand48
+        
+        #ifdef __cplusplus
+        extern "C"
+        #endif
+        char jrand48 (void);
+        
+        #if defined __stub_jrand48 || defined __stub___jrand48
+        fail fail fail this function is not going to work
+        #endif
+        
+        int main(void) {
+          return jrand48 ();
+        }
+-----------
+Command line: `cc C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/tmpzkeikq6a/testfile.c -o C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/tmpzkeikq6a/output.exe -D_FILE_OFFSET_BITS=64 -O0 -U_FORTIFY_SOURCE -std=c11 -Wl,--start-group -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 -Wl,--end-group` -> 1
+stderr:
+C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe: C:\msys64\tmp\cck9gbBh.o:testfile.c:(.text+0xe): undefined reference to `jrand48'
+collect2.exe: error: ld returned 1 exit status
+-----------
+Running compile:
+Working directory:  C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/tmp2byedku0
+Code:
+
+        int main(void) {
+
+        /* With some toolchains (MSYS2/mingw for example) the compiler
+         * provides various builtins which are not really implemented and
+         * fall back to the stdlib where they aren't provided and fail at
+         * build/link time. In case the user provides a header, including
+         * the header didn't lead to the function being defined, and the
+         * function we are checking isn't a builtin itself we assume the
+         * builtin is not functional and we just error out. */
+        #if !1 && !defined(jrand48) && !0
+            #error "No definition for __builtin_jrand48 found in the prefix"
+        #endif
+
+        #ifdef __has_builtin
+            #if !__has_builtin(__builtin_jrand48)
+                #error "__builtin_jrand48 not found"
+            #endif
+        #elif ! defined(jrand48)
+            __builtin_jrand48;
+        #endif
+        return 0;
+        }
+-----------
+Command line: `cc C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/tmp2byedku0/testfile.c -o C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/tmp2byedku0/output.exe -D_FILE_OFFSET_BITS=64 -O0 -U_FORTIFY_SOURCE -std=c11 -Wl,--start-group -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 -Wl,--end-group` -> 1
+stderr:
+C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/tmp2byedku0/testfile.c: In function 'main':
+C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/tmp2byedku0/testfile.c:17:18: error: #error "__builtin_jrand48 not found"
+   17 |                 #error "__builtin_jrand48 not found"
+      |                  ^~~~~
+-----------
+Checking for function "jrand48" : NO 
+Running compile:
+Working directory:  C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/tmpvgm0uegb
+Code:
+
+        #define reallocarray meson_disable_define_of_reallocarray
+        
+        #include <limits.h>
+        #undef reallocarray
+        
+        #ifdef __cplusplus
+        extern "C"
+        #endif
+        char reallocarray (void);
+        
+        #if defined __stub_reallocarray || defined __stub___reallocarray
+        fail fail fail this function is not going to work
+        #endif
+        
+        int main(void) {
+          return reallocarray ();
+        }
+-----------
+Command line: `cc C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/tmpvgm0uegb/testfile.c -o C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/tmpvgm0uegb/output.exe -D_FILE_OFFSET_BITS=64 -O0 -U_FORTIFY_SOURCE -std=c11 -Wl,--start-group -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 -Wl,--end-group` -> 1
+stderr:
+C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe: C:\msys64\tmp\cciE3WKZ.o:testfile.c:(.text+0xe): undefined reference to `reallocarray'
+collect2.exe: error: ld returned 1 exit status
+-----------
+Running compile:
+Working directory:  C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/tmpxwj0k0ig
+Code:
+
+        int main(void) {
+
+        /* With some toolchains (MSYS2/mingw for example) the compiler
+         * provides various builtins which are not really implemented and
+         * fall back to the stdlib where they aren't provided and fail at
+         * build/link time. In case the user provides a header, including
+         * the header didn't lead to the function being defined, and the
+         * function we are checking isn't a builtin itself we assume the
+         * builtin is not functional and we just error out. */
+        #if !1 && !defined(reallocarray) && !0
+            #error "No definition for __builtin_reallocarray found in the prefix"
+        #endif
+
+        #ifdef __has_builtin
+            #if !__has_builtin(__builtin_reallocarray)
+                #error "__builtin_reallocarray not found"
+            #endif
+        #elif ! defined(reallocarray)
+            __builtin_reallocarray;
+        #endif
+        return 0;
+        }
+-----------
+Command line: `cc C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/tmpxwj0k0ig/testfile.c -o C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/tmpxwj0k0ig/output.exe -D_FILE_OFFSET_BITS=64 -O0 -U_FORTIFY_SOURCE -std=c11 -Wl,--start-group -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 -Wl,--end-group` -> 1
+stderr:
+C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/tmpxwj0k0ig/testfile.c: In function 'main':
+C:/Users/ayush/Downloads/scrcpy-efootball/build/meson-private/tmpxwj0k0ig/testfile.c:17:18: error: #error "__builtin_reallocarray not found"
+   17 |                 #error "__builtin_reallocarray not found"
+      |                  ^~~~~
+-----------
+Checking for function "reallocarray" : NO 
+Configuring config.h using configuration
+Build targets in project: 2
+
+scrcpy 5.0.1
+
+  User defined options
+    buildtype      : release
+    compile_server : false
+    prebuilt_server: C:/Users/ayush/Downloads/scrcpy-efootball/scrcpy-server
+
+env[PKG_CONFIG_PATH]: C:\msys64\ucrt64\lib\pkgconfig;C:\msys64\ucrt64\share\pkgconfig
+env[PKG_CONFIG_SYSTEM_INCLUDE_PATH]: C:/msys64/ucrt64/include
+env[PKG_CONFIG_SYSTEM_LIBRARY_PATH]: C:/msys64/ucrt64/lib
+env[PKG_CONFIG]: C:\msys64\ucrt64\bin/pkg-config.exe
+-----------
+Called: `C:\msys64\ucrt64\bin/pkg-config.exe --variable=bindir libavformat` -> 0
+env[PKG_CONFIG_PATH]: C:\msys64\ucrt64\lib\pkgconfig;C:\msys64\ucrt64\share\pkgconfig
+env[PKG_CONFIG_SYSTEM_INCLUDE_PATH]: C:/msys64/ucrt64/include
+env[PKG_CONFIG_SYSTEM_LIBRARY_PATH]: C:/msys64/ucrt64/lib
+env[PKG_CONFIG]: C:\msys64\ucrt64\bin/pkg-config.exe
+-----------
+Called: `C:\msys64\ucrt64\bin/pkg-config.exe --print-variables libavformat` -> 0
+stdout:
+pcfiledir
+prefix
+exec_prefix
+libdir
+includedir
+-----------
+env[PKG_CONFIG_PATH]: C:\msys64\ucrt64\lib\pkgconfig;C:\msys64\ucrt64\share\pkgconfig
+env[PKG_CONFIG_SYSTEM_INCLUDE_PATH]: C:/msys64/ucrt64/include
+env[PKG_CONFIG_SYSTEM_LIBRARY_PATH]: C:/msys64/ucrt64/lib
+env[PKG_CONFIG]: C:\msys64\ucrt64\bin/pkg-config.exe
+-----------
+Called: `C:\msys64\ucrt64\bin/pkg-config.exe --variable=bindir libavcodec` -> 0
+env[PKG_CONFIG_PATH]: C:\msys64\ucrt64\lib\pkgconfig;C:\msys64\ucrt64\share\pkgconfig
+env[PKG_CONFIG_SYSTEM_INCLUDE_PATH]: C:/msys64/ucrt64/include
+env[PKG_CONFIG_SYSTEM_LIBRARY_PATH]: C:/msys64/ucrt64/lib
+env[PKG_CONFIG]: C:\msys64\ucrt64\bin/pkg-config.exe
+-----------
+Called: `C:\msys64\ucrt64\bin/pkg-config.exe --print-variables libavcodec` -> 0
+stdout:
+pcfiledir
+prefix
+exec_prefix
+libdir
+includedir
+-----------
+env[PKG_CONFIG_PATH]: C:\msys64\ucrt64\lib\pkgconfig;C:\msys64\ucrt64\share\pkgconfig
+env[PKG_CONFIG_SYSTEM_INCLUDE_PATH]: C:/msys64/ucrt64/include
+env[PKG_CONFIG_SYSTEM_LIBRARY_PATH]: C:/msys64/ucrt64/lib
+env[PKG_CONFIG]: C:\msys64\ucrt64\bin/pkg-config.exe
+-----------
+Called: `C:\msys64\ucrt64\bin/pkg-config.exe --variable=bindir libavutil` -> 0
+env[PKG_CONFIG_PATH]: C:\msys64\ucrt64\lib\pkgconfig;C:\msys64\ucrt64\share\pkgconfig
+env[PKG_CONFIG_SYSTEM_INCLUDE_PATH]: C:/msys64/ucrt64/include
+env[PKG_CONFIG_SYSTEM_LIBRARY_PATH]: C:/msys64/ucrt64/lib
+env[PKG_CONFIG]: C:\msys64\ucrt64\bin/pkg-config.exe
+-----------
+Called: `C:\msys64\ucrt64\bin/pkg-config.exe --print-variables libavutil` -> 0
+stdout:
+pcfiledir
+prefix
+exec_prefix
+libdir
+includedir
+-----------
+env[PKG_CONFIG_PATH]: C:\msys64\ucrt64\lib\pkgconfig;C:\msys64\ucrt64\share\pkgconfig
+env[PKG_CONFIG_SYSTEM_INCLUDE_PATH]: C:/msys64/ucrt64/include
+env[PKG_CONFIG_SYSTEM_LIBRARY_PATH]: C:/msys64/ucrt64/lib
+env[PKG_CONFIG]: C:\msys64\ucrt64\bin/pkg-config.exe
+-----------
+Called: `C:\msys64\ucrt64\bin/pkg-config.exe --variable=bindir libswresample` -> 0
+env[PKG_CONFIG_PATH]: C:\msys64\ucrt64\lib\pkgconfig;C:\msys64\ucrt64\share\pkgconfig
+env[PKG_CONFIG_SYSTEM_INCLUDE_PATH]: C:/msys64/ucrt64/include
+env[PKG_CONFIG_SYSTEM_LIBRARY_PATH]: C:/msys64/ucrt64/lib
+env[PKG_CONFIG]: C:\msys64\ucrt64\bin/pkg-config.exe
+-----------
+Called: `C:\msys64\ucrt64\bin/pkg-config.exe --print-variables libswresample` -> 0
+stdout:
+pcfiledir
+prefix
+exec_prefix
+libdir
+includedir
+-----------
+env[PKG_CONFIG_PATH]: C:\msys64\ucrt64\lib\pkgconfig;C:\msys64\ucrt64\share\pkgconfig
+env[PKG_CONFIG_SYSTEM_INCLUDE_PATH]: C:/msys64/ucrt64/include
+env[PKG_CONFIG_SYSTEM_LIBRARY_PATH]: C:/msys64/ucrt64/lib
+env[PKG_CONFIG]: C:\msys64\ucrt64\bin/pkg-config.exe
+-----------
+Called: `C:\msys64\ucrt64\bin/pkg-config.exe --variable=bindir sdl3` -> 0
+env[PKG_CONFIG_PATH]: C:\msys64\ucrt64\lib\pkgconfig;C:\msys64\ucrt64\share\pkgconfig
+env[PKG_CONFIG_SYSTEM_INCLUDE_PATH]: C:/msys64/ucrt64/include
+env[PKG_CONFIG_SYSTEM_LIBRARY_PATH]: C:/msys64/ucrt64/lib
+env[PKG_CONFIG]: C:\msys64\ucrt64\bin/pkg-config.exe
+-----------
+Called: `C:\msys64\ucrt64\bin/pkg-config.exe --print-variables sdl3` -> 0
+stdout:
+pcfiledir
+prefix
+exec_prefix
+libdir
+includedir
+-----------
+env[PKG_CONFIG_PATH]: C:\msys64\ucrt64\lib\pkgconfig;C:\msys64\ucrt64\share\pkgconfig
+env[PKG_CONFIG_SYSTEM_INCLUDE_PATH]: C:/msys64/ucrt64/include
+env[PKG_CONFIG_SYSTEM_LIBRARY_PATH]: C:/msys64/ucrt64/lib
+env[PKG_CONFIG]: C:\msys64\ucrt64\bin/pkg-config.exe
+-----------
+Called: `C:\msys64\ucrt64\bin/pkg-config.exe --variable=bindir libusb-1.0` -> 0
+env[PKG_CONFIG_PATH]: C:\msys64\ucrt64\lib\pkgconfig;C:\msys64\ucrt64\share\pkgconfig
+env[PKG_CONFIG_SYSTEM_INCLUDE_PATH]: C:/msys64/ucrt64/include
+env[PKG_CONFIG_SYSTEM_LIBRARY_PATH]: C:/msys64/ucrt64/lib
+env[PKG_CONFIG]: C:\msys64\ucrt64\bin/pkg-config.exe
+-----------
+Called: `C:\msys64\ucrt64\bin/pkg-config.exe --print-variables libusb-1.0` -> 0
+stdout:
+pcfiledir
+prefix
+exec_prefix
+libdir
+includedir
+-----------
+Found ninja-1.13.2 at C:\msys64\ucrt64\bin/ninja.exe
+Failed to guess install tag for C:/msys64/ucrt64/share/icons/hicolor/256x256/apps/scrcpy.png
+Failed to guess install tag for C:/msys64/ucrt64/share/icons/hicolor/256x256/apps/disconnected.png
+Failed to guess install tag for C:/msys64/ucrt64/share/zsh/site-functions/_scrcpy
+Failed to guess install tag for C:/msys64/ucrt64/share/bash-completion/completions/scrcpy
+Failed to guess install tag for C:/msys64/ucrt64/share/icons/hicolor/256x256/apps/scrcpy.png
+Failed to guess install tag for C:/msys64/ucrt64/share/icons/hicolor/256x256/apps/disconnected.png
+Failed to guess install tag for C:/msys64/ucrt64/share/zsh/site-functions/_scrcpy
+Failed to guess install tag for C:/msys64/ucrt64/share/bash-completion/completions/scrcpy
+Failed to guess install tag for C:/msys64/ucrt64/share/icons/hicolor/256x256/apps/scrcpy.png
+Failed to guess install tag for C:/msys64/ucrt64/share/icons/hicolor/256x256/apps/disconnected.png
+Failed to guess install tag for C:/msys64/ucrt64/share/zsh/site-functions/_scrcpy
+Failed to guess install tag for C:/msys64/ucrt64/share/bash-completion/completions/scrcpy
+Failed to guess install tag for C:/msys64/ucrt64/share/icons/hicolor/256x256/apps/scrcpy.png
+Failed to guess install tag for C:/msys64/ucrt64/share/icons/hicolor/256x256/apps/disconnected.png
+Failed to guess install tag for C:/msys64/ucrt64/share/zsh/site-functions/_scrcpy
+Failed to guess install tag for C:/msys64/ucrt64/share/bash-completion/completions/scrcpy

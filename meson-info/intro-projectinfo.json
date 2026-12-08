@@ -1,0 +1,10 @@
+{
+  "version": "5.0.1",
+  "descriptive_name": "scrcpy",
+  "license": [
+    "unknown"
+  ],
+  "license_files": [],
+  "subproject_dir": "subprojects",
+  "subprojects": []
+}

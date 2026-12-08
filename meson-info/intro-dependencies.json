@@ -1,0 +1,95 @@
+[
+  {
+    "name": "libavformat",
+    "type": "pkgconfig",
+    "version": "63.16.100",
+    "compile_args": [],
+    "link_args": [
+      "C:/msys64/ucrt64/lib/libavformat.dll.a"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": []
+  },
+  {
+    "name": "libavcodec",
+    "type": "pkgconfig",
+    "version": "63.24.100",
+    "compile_args": [],
+    "link_args": [
+      "C:/msys64/ucrt64/lib/libavcodec.dll.a"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": []
+  },
+  {
+    "name": "libavutil",
+    "type": "pkgconfig",
+    "version": "61.19.100",
+    "compile_args": [],
+    "link_args": [
+      "C:/msys64/ucrt64/lib/libavutil.dll.a"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": []
+  },
+  {
+    "name": "libswresample",
+    "type": "pkgconfig",
+    "version": "7.6.100",
+    "compile_args": [],
+    "link_args": [
+      "C:/msys64/ucrt64/lib/libswresample.dll.a"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": []
+  },
+  {
+    "name": "sdl3",
+    "type": "pkgconfig",
+    "version": "3.4.22",
+    "compile_args": [],
+    "link_args": [
+      "C:/msys64/ucrt64/lib/libSDL3.dll.a",
+      "-mwindows"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": []
+  },
+  {
+    "name": "libusb-1.0",
+    "type": "pkgconfig",
+    "version": "1.0.30",
+    "compile_args": [
+      "-IC:/msys64/ucrt64/include/libusb-1.0"
+    ],
+    "link_args": [
+      "C:/msys64/ucrt64/lib/libusb-1.0.dll.a"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": []
+  }
+]
