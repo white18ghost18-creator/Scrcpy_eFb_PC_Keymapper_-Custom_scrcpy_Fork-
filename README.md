@@ -56,3 +56,5 @@ Click inside the `scrcpy` mirror window to focus it, then press **`F8`** to togg
    ```bash
    git clone [https://github.com/white18ghost18-creator/Scrcpy_eFb_PC_Keymapper_-Custom_scrcpy_Fork-.git](https://github.com/white18ghost18-creator/Scrcpy_eFb_PC_Keymapper_-Custom_scrcpy_Fork-.git)
    cd Scrcpy_eFb_PC_Keymapper_-Custom_scrcpy_Fork-
+```
+### 📖 **Full Keymap & Calibration Guide:** [KEYMAP_AND_COORDS.md](KEYMAP_AND_COORDS.md)
